@@ -4,3 +4,5 @@
 
 Откройте `index.html` в браузере или запустите любой статический сервер из корня проекта.
 
+
+Сайт на GitHub Pages: https://innpot.github.io/zakrivayuschiy-teg-ad/
