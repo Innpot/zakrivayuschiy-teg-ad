@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,196 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header content-width">
+      <p class="header__logo">&lt;/HTML&gt;</p>
+      <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+    <main class="content-width">
+      <section class="cards" aria-label="История обучения">
+        <article class="card">
+          <h2 class="card__title">Фритрек и нулевой спринт</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-1" src="./images/road.svg" alt="Пиксельный фургон на дороге среди деревьев" />
+            <span class="card__label">&lt;Старт&gt;</span>
+          </div>
+          <div class="card__content"><p>Первое знакомство с платформой помогло выстроить ритм обучения. Я начал выделять время на практику и проверять результат каждого небольшого шага.</p><p>Удивление и интерес.</p></div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" d="M15 12h9v3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3v-6h3z"/>
+                  <path class="main-body" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"/>
+                  <path class="contour" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3zm0 3v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z" fill-rule="evenodd"/>
+                </g>
+                <path class="sparks" d="M1 3h3v3H1zm8-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 15h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Сперва было сложно</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-2" src="./images/road.svg" alt="Пиксельный фургон на дороге среди деревьев" />
+            <span class="card__label">&lt;Начало пути&gt;</span>
+          </div>
+          <div class="card__content"><p>Новые понятия сначала казались разрозненными. Когда я собрал первую страницу, стало понятнее, как элементы HTML складываются в структуру.</p><p>Появилась уверенность.</p></div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" d="M15 12h9v3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3v-6h3z"/>
+                  <path class="main-body" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"/>
+                  <path class="contour" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3zm0 3v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z" fill-rule="evenodd"/>
+                </g>
+                <path class="sparks" d="M1 3h3v3H1zm8-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 15h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Погоня за идеалом</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-3" src="./images/road.svg" alt="Пиксельный фургон на дороге среди деревьев" />
+            <span class="card__label">&lt;Сомнения&gt;</span>
+          </div>
+          <div class="card__content"><p>Я долго подбирал отступы и сравнивал результат с макетом. Постепенно научился проверять одну деталь за раз и замечать прогресс.</p><p>Учусь отпускать мелочи.</p></div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" d="M15 12h9v3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3v-6h3z"/>
+                  <path class="main-body" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"/>
+                  <path class="contour" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3zm0 3v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z" fill-rule="evenodd"/>
+                </g>
+                <path class="sparks" d="M1 3h3v3H1zm8-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 15h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">О тех, кто рядом</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-4" src="./images/road.svg" alt="Пиксельный фургон на дороге среди деревьев" />
+            <span class="card__label">&lt;Поддержка&gt;</span>
+          </div>
+          <div class="card__content"><p>Обсуждения и подсказки помогали увидеть задачу с другой стороны. Теперь я чаще формулирую вопрос и делюсь тем, что уже попробовал.</p><p>Вместе понятнее.</p></div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" d="M15 12h9v3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3v-6h3z"/>
+                  <path class="main-body" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"/>
+                  <path class="contour" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3zm0 3v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z" fill-rule="evenodd"/>
+                </g>
+                <path class="sparks" d="M1 3h3v3H1zm8-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 15h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Обходные стратегии</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-5" src="./images/road.svg" alt="Пиксельный фургон на дороге среди деревьев" />
+            <span class="card__label">&lt;Поиск решения&gt;</span>
+          </div>
+          <div class="card__content"><p>Иногда первый способ не срабатывал. Я возвращался к документации, проверял предположения и находил более простое решение.</p><p>Терпение и поиск.</p></div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" d="M15 12h9v3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3v-6h3z"/>
+                  <path class="main-body" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"/>
+                  <path class="contour" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3zm0 3v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z" fill-rule="evenodd"/>
+                </g>
+                <path class="sparks" d="M1 3h3v3H1zm8-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 15h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Когда всё получается</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-6" src="./images/road.svg" alt="Пиксельный фургон на дороге среди деревьев" />
+            <span class="card__label">&lt;Практика&gt;</span>
+          </div>
+          <div class="card__content"><p>Работа с сетками и адаптивностью дала ощущение контроля над страницей. Особенно приятно было увидеть, как макет меняется на узком экране.</p><p>Чувство роста.</p></div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" d="M15 12h9v3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3v-6h3z"/>
+                  <path class="main-body" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"/>
+                  <path class="contour" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3zm0 3v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z" fill-rule="evenodd"/>
+                </g>
+                <path class="sparks" d="M1 3h3v3H1zm8-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 15h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Куда двигаться дальше</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-7" src="./images/road.svg" alt="Пиксельный фургон на дороге среди деревьев" />
+            <span class="card__label">&lt;Новые детали&gt;</span>
+          </div>
+          <div class="card__content"><p>Анимации показали, сколько выразительности может дать небольшое движение. Я проверял наведение, фокус и состояние кнопок с клавиатуры.</p><p>Любопытство.</p></div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" d="M15 12h9v3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3v-6h3z"/>
+                  <path class="main-body" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"/>
+                  <path class="contour" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3zm0 3v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z" fill-rule="evenodd"/>
+                </g>
+                <path class="sparks" d="M1 3h3v3H1zm8-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 15h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Финишная черта</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-8" src="./images/road.svg" alt="Пиксельный фургон на дороге среди деревьев" />
+            <span class="card__label">&lt;Итог&gt;</span>
+          </div>
+          <div class="card__content"><p>Этот проект собрал вместе навыки разметки, стилей и проверки интерфейса. Впереди ещё много практики, но теперь начинать гораздо спокойнее.</p><p>Готов к новому.</p></div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="core" d="M15 12h9v3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3v-6h3z"/>
+                  <path class="main-body" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"/>
+                  <path class="contour" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3zm0 3v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z" fill-rule="evenodd"/>
+                </g>
+                <path class="sparks" d="M1 3h3v3H1zm8-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 15h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+      </section>
+      <button class="save-button button" type="button" aria-haspopup="dialog">
+        <svg class="floppy-icon" aria-hidden="true"><use href="./svg/floppy.svg#floppy"></use></svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+    <dialog class="save-dialog" aria-labelledby="dialog-title">
+      <div class="save-dialog__content">
+        <svg class="floppy-icon" aria-hidden="true"><use href="./svg/floppy.svg#floppy"></use></svg>
+        <p id="dialog-title">Вставьте дискету, чтобы продолжить</p>
+        <form method="dialog">
+          <button class="button dialog-button" type="submit"><span class="button__text">ОК</span></button>
+        </form>
+      </div>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
